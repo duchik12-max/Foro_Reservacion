@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Foro_Reservacion/Foro_Reservacion.vcxproj" Id="e2d8500a-f64b-4a58-97cd-68828cfd1e36" />
+</Solution>
